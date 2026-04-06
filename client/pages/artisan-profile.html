@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#e5e2e1",
+                    "surface-tint": "#ffb95f",
+                    "on-tertiary-fixed": "#002113",
+                    "tertiary": "#56e5a9",
+                    "inverse-surface": "#e5e2e1",
+                    "outline-variant": "#534434",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "on-primary-fixed-variant": "#653e00",
+                    "outline": "#a08e7a",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-container": "#dfbcff",
+                    "secondary-container": "#7c03d3",
+                    "on-secondary-fixed": "#2c0051",
+                    "surface-bright": "#3a3939",
+                    "on-secondary": "#490080",
+                    "on-secondary-fixed-variant": "#6800b4",
+                    "primary-fixed-dim": "#ffb95f",
+                    "surface-container-low": "#1c1b1b",
+                    "primary-fixed": "#ffddb8",
+                    "tertiary-container": "#30c88f",
+                    "secondary-fixed": "#f0dbff",
+                    "secondary": "#ddb8ff",
+                    "primary-container": "#f59e0b",
+                    "secondary-container": "#7c03d3",
+                    "surface-dim": "#131313",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary": "#003824",
+                    "inverse-primary": "#855300",
+                    "secondary-fixed-dim": "#ddb8ff",
+                    "background": "#131313",
+                    "on-primary-fixed": "#2a1700",
+                    "surface-variant": "#353534",
+                    "on-primary": "#472a00",
+                    "surface-container-highest": "#353534",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-high": "#2a2a2a",
+                    "primary": "#ffc174",
+                    "error-container": "#93000a",
+                    "surface": "#131313",
+                    "on-primary-container": "#613b00",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "on-surface": "#e5e2e1",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#d8c3ad",
+                    "on-tertiary-container": "#004e34",
+                    "surface-container": "#201f1f",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(53, 53, 52, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface-container-lowest text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl bg-gradient-to-b from-[#3a3939]/10 to-transparent shadow-[0_24px_40px_-15px_rgba(245,158,11,0.08)]">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-on-surface active:scale-95 transition-transform">arrow_back</button>
+<span class="text-2xl font-black text-[#f59e0b] tracking-tighter font-headline">FixNow</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-gray-400 hover:opacity-80 transition-opacity">share</button>
+<button class="material-symbols-outlined text-gray-400 hover:opacity-80 transition-opacity">notifications</button>
+</div>
+</div>
+</header>
+<main id="profile-main" class="pb-32 pt-20">
+<!-- Hero Section -->
+<section id="hero-section" class="relative w-full h-[530px] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a confident expert carpenter in a sunlit workshop, dust particles in the air, cinematic lighting, warm amber tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4rM1Mb_GFX1isj5x-160OE_R1OuxYVE9Lbd5kWRxFtEwktxpHjArVydZzzf7iv7Z4wRYhX95QzqKdznFIy519tpALlDaSpr9aWa-0F0Ab79QSADy72k74cftzGgIumtHIl1AUIa8Ep8EU7DFERKpZK6QlfwUgBEugieByXioFjFpmDRLkFaAAt62v13W9ZgMvKIm5F6rTC39lhCKd-tslbsW4V5kxK48g9PVgkEpJlVqXjfsSlvtbZUOt7BuQW8EFiBNOiBZX1_8F"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<div class="flex items-center gap-2 mb-3">
+<span class="bg-secondary-container text-secondary px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                        Verified Artisan
+                    </span>
+<span class="bg-surface-container-highest/80 backdrop-blur-md text-primary px-4 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+                        4.9 (124 Reviews)
+                    </span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline font-extrabold tracking-tight text-white mb-2 leading-none">Marcus Thorne</h1>
+<p class="text-primary text-xl font-medium tracking-wide">Master Cabinet Maker &amp; Wood Artisan</p>
+</div>
+</section>
+<!-- Profile Bento Content -->
+<div id="profile-content" class="px-6 max-w-7xl mx-auto -mt-8 relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Bio & Experience -->
+<div class="md:col-span-2 space-y-6">
+<div class="glass-panel p-8 rounded-xl">
+<div class="flex items-center justify-between mb-6">
+<span class="text-xs font-bold uppercase tracking-[0.2em] text-primary/60">Professional Bio</span>
+<div class="flex items-center gap-2 text-primary">
+<span class="text-3xl font-black font-headline tracking-tighter">12</span>
+<span class="text-[10px] font-bold uppercase leading-none">Years of<br/>Experience</span>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed text-lg font-light">
+                        Specializing in bespoke cabinetry and structural restoration, I bring over a decade of precision craft to every FixNow project. My approach blends traditional joinery techniques with modern structural integrity, ensuring that your furniture and home fixtures aren't just repaired, but enhanced for a lifetime.
+                    </p>
+</div>
+<!-- Gallery Section -->
+<div class="space-y-4">
+<div class="flex items-center justify-between px-2">
+<h3 class="text-xl font-headline font-bold">Gallery of Past Work</h3>
+<button class="text-primary text-sm font-semibold hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="aspect-square rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="handcrafted dark oak dining table with intricate wood grain details, soft studio lighting on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk8qEOjbZs9t42APb_eG_gPAE_BnZZCVbifYYd14uHDXetyg9LBcDoQDuam2_HVgr2Os3rQ-xRTkLfURLMp1daFGaJySMGPsDLs5ibKsRr66Yr5wY1Wumb6D8ptl9a-k7JMxOjGj5Kt6aTbv7El_e6PkJhgxi8G55ebZ51CGolIwJxWpvTpzllh994kub-3KqSQgc70jebvgjpEYXpJVlp3A-_LllbYcMPQAGDtuml1tYCVcQU2c9-oocsO_RFfxw2jxFxt91x2OJ0"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="restored vintage wooden chair in a bright workshop, detailed focus on the polished wood and velvet upholstery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2OVs2xCcIs6k5SDSmoIafinij79MnoYItTfNtXeTgyISPVWDCleqj8HSLjVvE2TpeqjbulZuo9rbhSrGZKkG0E542CZdFeOtMk1ZMakUeXzUAoEw25Ib0aDGLbbtmlqFJrhXyp3B1dEllG4_ASNLOLSBd8M7lePUCfnCMDeszbeZvT27wgaO68_Dgow9rdr_-Msr4ZNCVkz3DxQWh43iMNmDMybZ4MlSH_F1UyRk-FZxHWUL_RhwKmOBrnyQiCCw7X8Ds12zzziOd"/>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="modern minimalist kitchen cabinets made of light birch wood, clean lines, high-end architectural photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-M-aMxXT045peCLj6p2gXH1dGswREG7sQ_-pmnziXxYu7g16BcrgTeyjxBshe_sptb7i628zm5ljRuPZAcdTQXC0M57NSDZNj72XfiqXydwf_UENNoDyXGo1SAWeUR4jMkMAeyfvjCUlNfubAMoINuejHpcIR7D_lIYC_hk9dTyI6SdA-tWgP9G20MlwRgKqd4dFkF07Y1GEHFOnMmM9p-JyW_dqmPq1iginq4GCAlQ-9e00XLAi2REtPK2lp7sT3KQBQT7SGlAiK"/>
+</div>
+</div>
+</div>
+<!-- Reviews & Social Proof -->
+<div class="space-y-4">
+<h3 class="text-xl font-headline font-bold px-2">Reviews &amp; Social Proof</h3>
+<div class="space-y-4">
+<div class="glass-panel p-6 rounded-xl flex gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 border-2 border-primary/20">
+<img class="w-full h-full object-cover" data-alt="portrait of a middle-aged man smiling, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANQ5QG7mK92kgSaXWxV5nn_JnPVo4QBHSOzWIfl6cVAwVyICyr-5Sm7qsSGVVFBDaTdJAc3EPkhNsZcKBuCf9HDrNfl4U-AnKk45fggfGXrPbzuRg2-zEIOXBPceKYVJ3DgR7bXUQND6c_S_VSKlvgNdRod7ZJC3vlep2wteOM1su3TRD7dOt863Oebh5mHS58erhdWIu-ODKVUdfTvjLvvXlvTFGC7Qhc2Fk8EIXlK5YNMh4Y7i2rZviRnZ2gt6K1k3ll75wDnJra"/>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-bold">David Chen</span>
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-on-surface-variant text-sm italic">"Marcus restored a family heirloom desk that I thought was beyond repair. His attention to detail is world-class. Absolute professional."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Cards -->
+<div class="space-y-6">
+<!-- Certifications -->
+<div class="bg-surface-container p-6 rounded-xl border-l-4 border-tertiary">
+<span class="text-[10px] font-black uppercase tracking-[0.2em] text-tertiary mb-4 block">Trust &amp; Verification</span>
+<h4 class="font-headline font-bold text-lg mb-4">Certifications</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-3 bg-surface-container-high/50 p-3 rounded-lg">
+<span class="material-symbols-outlined text-tertiary">check_circle</span>
+<div>
+<p class="text-sm font-bold">NIN Verified</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Identity confirmed via National Portal</p>
+</div>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-high/50 p-3 rounded-lg">
+<span class="material-symbols-outlined text-tertiary">workspace_premium</span>
+<div>
+<p class="text-sm font-bold">Master Joiner Cert</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Artisan Guild of Excellence</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Service Metrics -->
+<div class="glass-panel p-6 rounded-xl border-l-4 border-primary">
+<span class="text-[10px] font-black uppercase tracking-[0.2em] text-primary mb-4 block">Availability</span>
+<div class="flex items-center gap-2 mb-4">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="text-sm font-medium">Available for new bookings</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="text-center p-4 bg-surface-container-lowest/50 rounded-xl">
+<p class="text-2xl font-black font-headline">45min</p>
+<p class="text-[9px] uppercase font-bold text-on-surface-variant">Response Time</p>
+</div>
+<div class="text-center p-4 bg-surface-container-lowest/50 rounded-xl">
+<p class="text-2xl font-black font-headline">98%</p>
+<p class="text-[9px] uppercase font-bold text-on-surface-variant">Completion Rate</p>
+</div>
+</div>
+</div>
+<!-- Location Map Placeholder -->
+<div class="rounded-xl overflow-hidden h-48 relative">
+<div class="absolute inset-0 bg-surface-container-high">
+<img class="w-full h-full object-cover opacity-50" data-alt="abstract dark map with glowing golden route lines and service area highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG1mlAz7fD-pYyVIjOxpV7RINSybPJpa706zffnEyZ-3MADFRuoV86r6Zk3i_WzMCO27d5IxqVO-mcFRzn0b4m1zHE79gPkJR3r7UkOGzqUE6j1TFerWRQvFb5g7hm36sgIdXf73L1pkLZkGJRRJ4_k_uaobAUHyMS4Q-bZrYdJPO6KrovafRQo22CfN5AiB4zDvc9LCa6nghUnc1JtsamrVn3CgQyY4idQBclo3N08TUWAYYq4LzpVMMbDMIe6-KL-HtTUgMFYb9a"/>
+</div>
+<div class="absolute inset-0 flex flex-col items-center justify-center bg-black/40 backdrop-blur-[1px]">
+<span class="material-symbols-outlined text-primary text-4xl mb-2">location_on</span>
+<p class="font-bold text-white">Lagos Central Area</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-widest">Covers 15km radius</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Sticky Book Now Button -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest to-transparent z-[60]">
+<div class="max-w-7xl mx-auto flex items-center justify-between gap-6 glass-panel p-4 rounded-2xl border border-primary/10 shadow-2xl">
+<div class="hidden md:block">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Starting From</p>
+<p class="text-2xl font-black font-headline text-white">₦15,000<span class="text-xs font-normal text-on-surface-variant ml-1">/visit</span></p>
+</div>
+<button class="flex-1 bg-gradient-to-r from-[#ffc174] to-[#f59e0b] text-on-primary-container font-headline font-extrabold text-lg py-4 px-8 rounded-xl shadow-[0_10px_30px_rgba(245,158,11,0.3)] hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+                BOOK NOW
+            </button>
+</div>
+</div>
+<!-- Bottom Navigation Shell (Contextual suppression for Details Page if needed, but keeping for top-level artisan) -->
+<nav class="fixed bottom-0 w-full rounded-t-[2rem] z-50 bg-[#0e0e0e]/80 backdrop-blur-2xl border-t border-[#f59e0b]/10 shadow-[0_-10px_40px_rgba(0,0,0,0.5)] md:hidden">
+<div class="flex justify-around items-center h-20 px-4 pb-2 w-full">
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#f59e0b] bg-[#f59e0b]/10 rounded-2xl px-4 py-2 active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">build</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">event_note</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Bookings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</div>
+</nav>
+
+<script src="../scripts/api.js"></script>
+<script>
+/**
+ * artisan-profile.js — Artisan Profile page
+ * Loads and renders a single artisan's full profile from the API.
+ */
+
+const params      = Router.params();
+const artisanId   = params.id;
+const profileMain = document.getElementById('profile-main');
+
+if (!artisanId) {
+  Router.go('artisans');
+}
+
+// ── Render full profile ───────────────────────────────
+async function loadProfile() {
+  if (!profileMain) return;
+  try {
+    const data    = await API.get('/artisans/' + artisanId);
+    const artisan = data.data;
+    const user    = artisan.userId || {};
+    const rating  = (artisan.averageRating || 0).toFixed(1);
+    const reviews = artisan.totalReviews || 0;
+    const jobs    = artisan.completedJobs || 0;
+    const price   = artisan.callOutFee || 0;
+    const hourly  = artisan.hourlyRate || 0;
+
+    // ── Hero section ──────────────────────────────────
+    const heroSection = document.getElementById('hero-section');
+    if (heroSection) {
+      heroSection.innerHTML = `
+        <div class="w-full h-full bg-surface-container-high">
+          ${user.avatar
+            ? `<img src="${user.avatar}" alt="${user.name}" class="w-full h-full object-cover object-top"/>`
+            : `<div class="w-full h-full flex items-center justify-center"><span class="material-symbols-outlined text-[120px] text-primary/20">person</span></div>`
+          }
+          <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+        </div>
+        <div class="absolute bottom-0 left-0 p-8 w-full">
+          <div class="flex items-center gap-2 mb-3">
+            ${artisan.isVerifiedPro
+              ? '<span class="flex items-center gap-1 bg-secondary-container/30 backdrop-blur-md text-secondary text-[10px] font-bold px-3 py-1 rounded-full border border-secondary/20"><span class="material-symbols-outlined text-[12px]" style="font-variation-settings: \'FILL\' 1;">verified</span> Verified Artisan</span>'
+              : ''}
+            <span class="flex items-center gap-1 bg-surface-container/60 backdrop-blur-md text-on-surface text-[10px] font-bold px-3 py-1 rounded-full">
+              <span class="material-symbols-outlined text-[12px] text-primary" style="font-variation-settings: \'FILL\' 1;">star</span>
+              ${rating} (${reviews} Reviews)
+            </span>
+          </div>
+          <h2 class="text-4xl font-extrabold font-headline text-on-background mb-1">${user.name || 'Artisan'}</h2>
+          <p class="text-on-surface-variant text-sm">${artisan.headline || artisan.primaryService}</p>
+        </div>`;
+    }
+
+    // ── Profile content bento ─────────────────────────
+    const profileContent = document.getElementById('profile-content');
+    if (profileContent) {
+      const specs = artisan.subSpecialties || [];
+      const avail = artisan.availability || [];
+      const avail_days = avail.map(a => a.day).join(' · ') || 'Contact for availability';
+
+      profileContent.innerHTML = `
+        <!-- Bio & Info — 2/3 width -->
+        <div class="md:col-span-2 space-y-6">
+          <div class="glass-panel p-8 rounded-xl">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-xl font-headline font-bold text-on-background">About</h3>
+              <div class="flex items-center gap-2 text-sm text-on-surface-variant">
+                <span class="material-symbols-outlined text-base text-tertiary">check_circle</span>
+                ${jobs} jobs completed
+              </div>
+            </div>
+            <p class="text-on-surface-variant leading-relaxed mb-6">${artisan.bio || 'No bio provided yet.'}</p>
+            ${specs.length > 0 ? `
+            <div class="flex flex-wrap gap-2">
+              ${specs.map(s => `<span class="px-3 py-1 rounded-full bg-primary/10 text-primary text-[11px] font-bold uppercase tracking-wide">${s}</span>`).join('')}
+            </div>` : ''}
+          </div>
+
+          <!-- Portfolio gallery -->
+          ${artisan.portfolio && artisan.portfolio.length > 0 ? `
+          <div class="space-y-4">
+            <div class="flex items-center justify-between px-2">
+              <h3 class="text-lg font-headline font-bold text-on-background">Portfolio</h3>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+              ${artisan.portfolio.slice(0, 6).map(item => `
+              <div class="aspect-square rounded-xl overflow-hidden group bg-surface-container-high">
+                <img src="${item.imageUrl}" alt="${item.caption || 'Portfolio'}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+              </div>`).join('')}
+            </div>
+          </div>` : ''}
+        </div>
+
+        <!-- Side cards — 1/3 width -->
+        <div class="space-y-6">
+          <!-- Pricing card -->
+          <div class="glass-panel p-6 rounded-xl">
+            <h4 class="font-headline font-bold text-on-background mb-4">Pricing</h4>
+            <div class="space-y-3">
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-on-surface-variant">Call-out fee</span>
+                <span class="font-bold text-primary">${UI.currency(price)}</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm text-on-surface-variant">Hourly rate</span>
+                <span class="font-bold text-on-background">${UI.currency(hourly)}/hr</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats card -->
+          <div class="glass-panel p-6 rounded-xl">
+            <h4 class="font-headline font-bold text-on-background mb-4">Stats</h4>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="text-2xl font-black text-primary">${rating}</span>
+                <span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Rating</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-2xl font-black text-on-background">${reviews}</span>
+                <span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Reviews</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-2xl font-black text-on-background">${jobs}</span>
+                <span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Jobs</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <span class="text-sm font-black text-tertiary">${artisan.isAvailable ? 'Open' : 'Busy'}</span>
+                <span class="text-[10px] uppercase tracking-widest text-on-surface-variant">Status</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability -->
+          <div class="glass-panel p-6 rounded-xl">
+            <h4 class="font-headline font-bold text-on-background mb-3">Availability</h4>
+            <p class="text-sm text-on-surface-variant">${avail_days}</p>
+          </div>
+
+          <!-- Book button -->
+          <button class="w-full py-4 bg-gradient-to-br from-primary to-primary-container rounded-xl font-headline font-extrabold text-on-primary-container shadow-lg shadow-primary/20 active:scale-95 transition-transform text-lg"
+                  onclick="BookingDraft.set({ artisanId: '${artisan._id}', artisanName: '${user.name}', serviceName: '${artisan.primaryService}' }); Router.go('booking', { artisanId: '${artisan._id}' })">
+            BOOK NOW
+          </button>
+        </div>`;
+    }
+
+  } catch (e) {
+    if (profileMain) UI.showError(profileMain, 'Could not load artisan profile.');
+  }
+}
+
+loadProfile();
+</script>
+
+</body></html>

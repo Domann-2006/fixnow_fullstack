@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FixNow | Premium Services</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#e5e2e1",
+                    "surface-tint": "#ffb95f",
+                    "on-tertiary-fixed": "#002113",
+                    "tertiary": "#56e5a9",
+                    "inverse-surface": "#e5e2e1",
+                    "outline-variant": "#534434",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "on-primary-fixed-variant": "#653e00",
+                    "outline": "#a08e7a",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "on-secondary-container": "#dfbcff",
+                    "secondary-container": "#7c03d3",
+                    "on-secondary-fixed": "#2c0051",
+                    "surface-bright": "#3a3939",
+                    "on-secondary": "#490080",
+                    "on-secondary-fixed-variant": "#6800b4",
+                    "primary-fixed-dim": "#ffb95f",
+                    "surface-container-low": "#1c1b1b",
+                    "primary-fixed": "#ffddb8",
+                    "tertiary-container": "#30c88f",
+                    "secondary-fixed": "#f0dbff",
+                    "secondary": "#ddb8ff",
+                    "primary-container": "#f59e0b",
+                    "surface-dim": "#131313",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary": "#003824",
+                    "inverse-primary": "#855300",
+                    "secondary-fixed-dim": "#ddb8ff",
+                    "background": "#131313",
+                    "on-primary-fixed": "#2a1700",
+                    "surface-variant": "#353534",
+                    "on-primary": "#472a00",
+                    "surface-container-highest": "#353534",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-high": "#2a2a2a",
+                    "primary": "#ffc174",
+                    "error-container": "#93000a",
+                    "surface": "#131313",
+                    "on-primary-container": "#613b00",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#6ffbbe",
+                    "on-surface": "#e5e2e1",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#d8c3ad",
+                    "on-tertiary-container": "#004e34",
+                    "surface-container": "#201f1f",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "1.5rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { background-color: #0e0e0e; color: #e5e2e1; font-family: 'Inter', sans-serif; }
+        .glass-card { background: rgba(53, 53, 52, 0.6); backdrop-filter: blur(24px); }
+        .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .service-glow:hover { box-shadow: 0 0 30px rgba(245, 158, 11, 0.15); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl bg-gradient-to-b from-[#3a3939]/10 to-transparent shadow-[0_24px_40px_-15px_rgba(245,158,11,0.08)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Professional headshot of a friendly man in a dark polo shirt against a neutral grey studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc8hm7Pn1fCgAybX6TBRhQZvm2gb-8T5WrUykw-X6DA-pIVFmW4dhBVDryfS47TUjNl6Op-BDnHOnrILxVttacbDSIPmJ-XE05XLDD_gghkpV76cUsxgOrZUK4S68mHj9biZAtdq1H2zoYPIdoTu6H1P1j4hhMzGtt1kkaGuph3zaddxt4Q_MbekVKk-QGJ1fD_gE7zEKmjbjrI7YAGYW-jEpCBufnLdZxbdvjd85w4PExIKLaDKdzDPqHMMmit3gnAbWuR6F2-1o2"/>
+</div>
+<div class="hidden sm:block">
+<p class="text-[10px] text-primary/60 font-bold tracking-widest uppercase">Service Portal</p>
+<p id="header-name" class="text-on-surface font-semibold text-sm">Hello</p>
+</div>
+</div>
+<div class="text-2xl font-black text-[#f59e0b] tracking-tighter font-['Plus_Jakarta_Sans']">FixNow</div>
+<div class="flex items-center gap-4">
+<button class="text-gray-400 hover:opacity-80 transition-opacity active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-28 px-6 max-w-7xl mx-auto">
+<!-- Hero & Filter Section -->
+<section class="mb-12">
+<div class="mb-8">
+<span class="font-label text-[11px] font-extrabold text-primary uppercase tracking-[0.2em] mb-2 block">Premium Marketplace</span>
+<h1 class="headline-font text-5xl md:text-6xl font-extrabold text-on-surface tracking-tighter leading-tight max-w-2xl">
+                    Expert care for <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">your sanctuary.</span>
+</h1>
+</div>
+<!-- Search Bar -->
+<div class="relative group max-w-xl">
+<div class="absolute inset-y-0 left-5 flex items-center pointer-events-none text-primary">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-5 pl-14 pr-6 text-on-surface placeholder:text-gray-500 focus:ring-2 focus:ring-primary/20 transition-all outline-none" id="search-input" placeholder="Search for repair or installation..." type="text"/>
+<div class="absolute inset-y-0 right-4 flex items-center">
+<button class="bg-primary/10 text-primary px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider">Filter</button>
+</div>
+</div>
+</section>
+<!-- Category Tags -->
+<div id="category-tags" class="flex gap-3 overflow-x-auto pb-6 no-scrollbar">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary-container text-xs font-bold whitespace-nowrap">All Services</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors">Emergency</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors">Maintenance</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors">Renovation</button>
+</div>
+<!-- Service Grid -->
+<div id="service-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-12">
+<!-- Plumbing Card -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl transition-all group-hover:bg-primary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">plumbing</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$49</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">Plumbing</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Leak repair, faucet installation, and emergency pipe maintenance.</p>
+</div>
+</div>
+<!-- Electrical Card -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-secondary/5 rounded-full blur-3xl transition-all group-hover:bg-secondary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">electric_bolt</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$65</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">Electrical</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Full house wiring, panel upgrades, and smart home lighting solutions.</p>
+</div>
+</div>
+<!-- AC Tech Card -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-tertiary/5 rounded-full blur-3xl transition-all group-hover:bg-tertiary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl">ac_unit</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$89</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">AC Technology</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Precision HVAC cooling systems repair and seasonal maintenance.</p>
+</div>
+</div>
+<!-- Carpentry Card -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl transition-all group-hover:bg-primary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">carpenter</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$120</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">Carpentry</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Custom furniture, cabinet restoration, and precision woodwork.</p>
+</div>
+</div>
+<!-- Painting Card -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-secondary/5 rounded-full blur-3xl transition-all group-hover:bg-secondary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl">format_paint</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$150</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">Painting</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Interior and exterior premium finishes with eco-friendly coatings.</p>
+</div>
+</div>
+<!-- Cleaning Card (Bento Style Shift) -->
+<div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group bg-gradient-to-br from-surface-container-low to-surface-container-highest">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-tertiary/5 rounded-full blur-3xl transition-all group-hover:bg-tertiary/10"></div>
+<div class="flex justify-between items-start relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-tertiary/10 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-3xl">cleaning_services</span>
+</div>
+<div class="text-right">
+<p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+<p class="headline-font text-2xl font-bold text-on-surface">$35</p>
+</div>
+</div>
+<div class="relative z-10">
+<h3 class="headline-font text-2xl font-bold mb-1">Sanitization</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">Deep cleaning, carpet shampooing, and professional post-construction cleanup.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full rounded-t-[2rem] z-50 bg-[#0e0e0e]/80 backdrop-blur-2xl border-t border-[#f59e0b]/10 shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<div class="flex justify-around items-center h-20 px-4 pb-2 w-full">
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="/pages/home.html">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#f59e0b] bg-[#f59e0b]/10 rounded-2xl px-4 py-2 active:scale-90 duration-200" href="/pages/services.html">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">build</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Services</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="/pages/bookings.html">
+<span class="material-symbols-outlined mb-1">event_note</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Bookings</span>
+</a>
+<a class="flex flex-col items-center justify-center text-gray-500 opacity-60 hover:text-[#ffc174] transition-colors active:scale-90 duration-200" href="/pages/profile.html">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-['Inter'] text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</a>
+</div>
+</nav>
+<!-- FAB -->
+<div class="fixed bottom-24 right-6 z-40">
+<button class="w-16 h-16 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center shadow-lg shadow-primary/20 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-on-primary-container text-3xl" style="font-variation-settings: 'FILL' 1;">add</span>
+</button>
+</div>
+
+<script src="../scripts/api.js"></script>
+<script>
+/**
+ * services.js — Browse Services page
+ * Loads service categories from API, renders cards matching original design.
+ * Supports search + category filter.
+ */
+
+const serviceGrid    = document.getElementById('service-grid');
+const categoryTags   = document.getElementById('category-tags');
+const searchInput    = document.getElementById('search-input');
+const headerName     = document.getElementById('header-name');
+
+// ── Header greeting ───────────────────────────────────
+const user = Auth.getUser();
+if (headerName && user) headerName.textContent = `Hello, ${user.name.split(' ')[0]}`;
+
+// ── State ─────────────────────────────────────────────
+let activeCategory = 'All';
+let searchQuery    = '';
+let allServices    = [];
+
+const ACCENT = ['primary', 'secondary', 'tertiary'];
+
+// ── Render service grid ───────────────────────────────
+function renderServices(services) {
+  if (!serviceGrid) return;
+  if (services.length === 0) {
+    UI.showEmpty(serviceGrid, 'No services found', 'search_off');
+    return;
+  }
+  serviceGrid.innerHTML = services.map((svc, i) => {
+    const accent = ACCENT[i % ACCENT.length];
+    const price  = svc.basePriceFrom ? UI.currency(svc.basePriceFrom) : '—';
+    return `
+      <div class="glass-card service-glow rounded-xl p-6 flex flex-col justify-between h-[240px] relative overflow-hidden group cursor-pointer"
+           onclick="Router.go('artisans', { service: '${svc._id}', serviceName: encodeURIComponent('${svc.name}') })">
+        <div class="absolute -right-12 -top-12 w-48 h-48 bg-${accent}/5 rounded-full blur-3xl transition-all group-hover:bg-${accent}/10"></div>
+        <div class="flex justify-between items-start relative z-10">
+          <div class="w-14 h-14 rounded-2xl bg-${accent}/10 flex items-center justify-center text-${accent}">
+            <span class="material-symbols-outlined text-3xl">${svc.icon || 'build'}</span>
+          </div>
+          <div class="text-right">
+            <p class="text-[10px] text-gray-500 uppercase font-bold tracking-widest">Starting at</p>
+            <p class="headline-font text-2xl font-bold text-on-surface">${price}</p>
+          </div>
+        </div>
+        <div class="relative z-10">
+          <h3 class="headline-font text-2xl font-bold mb-1">${svc.name}</h3>
+          <p class="text-on-surface-variant text-sm line-clamp-2 max-w-[80%]">${svc.description || ''}</p>
+        </div>
+      </div>`;
+  }).join('');
+}
+
+// ── Filter logic ──────────────────────────────────────
+function applyFilters() {
+  let filtered = allServices;
+  if (activeCategory !== 'All') filtered = filtered.filter(s => s.category === activeCategory);
+  if (searchQuery) {
+    const re = new RegExp(searchQuery, 'i');
+    filtered = filtered.filter(s => re.test(s.name) || re.test(s.description));
+  }
+  renderServices(filtered);
+}
+
+// ── Render category tag pills ─────────────────────────
+function renderCategories(categories) {
+  if (!categoryTags) return;
+  const allBtn = `<button id="cat-all" class="px-6 py-2 rounded-full bg-primary text-on-primary-container text-xs font-bold whitespace-nowrap" onclick="setCategory('All')">All Services</button>`;
+  const pills = categories.map(cat =>
+    `<button class="cat-pill px-6 py-2 rounded-full bg-surface-container-high text-on-surface text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors" onclick="setCategory('${cat}')">${cat}</button>`
+  ).join('');
+  categoryTags.innerHTML = allBtn + pills;
+}
+
+function setCategory(cat) {
+  activeCategory = cat;
+  // Update active pill styling
+  document.querySelectorAll('.cat-pill, #cat-all').forEach(btn => {
+    const isActive = btn.textContent.trim() === (cat === 'All' ? 'All Services' : cat);
+    btn.className = isActive
+      ? 'cat-pill px-6 py-2 rounded-full bg-primary text-on-primary-container text-xs font-bold whitespace-nowrap'
+      : 'cat-pill px-6 py-2 rounded-full bg-surface-container-high text-on-surface text-xs font-bold whitespace-nowrap hover:bg-surface-container-highest transition-colors';
+  });
+  applyFilters();
+}
+
+// ── Load data ─────────────────────────────────────────
+async function loadServices() {
+  UI.skeleton(serviceGrid, true);
+  try {
+    const [svcData, catData] = await Promise.all([
+      API.get('/services?limit=50'),
+      API.get('/services/categories'),
+    ]);
+    allServices = svcData.data || [];
+    renderCategories(catData.data || []);
+
+    // Apply ?q= from URL
+    const params = Router.params();
+    if (params.q) {
+      searchQuery = params.q;
+      if (searchInput) searchInput.value = params.q;
+    }
+    applyFilters();
+  } catch (e) {
+    UI.showError(serviceGrid, 'Could not load services. Is the backend running?');
+  } finally {
+    UI.skeleton(serviceGrid, false);
+  }
+}
+
+// ── Search ────────────────────────────────────────────
+if (searchInput) {
+  searchInput.addEventListener('input', (e) => {
+    searchQuery = e.target.value.trim();
+    applyFilters();
+  });
+}
+
+loadServices();
+</script>
+
+</body></html>

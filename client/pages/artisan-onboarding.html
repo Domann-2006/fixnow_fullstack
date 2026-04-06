@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FixNow Artisan Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#e5e2e1",
+                        "surface-tint": "#ffb95f",
+                        "on-tertiary-fixed": "#002113",
+                        "tertiary": "#56e5a9",
+                        "inverse-surface": "#e5e2e1",
+                        "outline-variant": "#534434",
+                        "on-tertiary-fixed-variant": "#005236",
+                        "on-primary-fixed-variant": "#653e00",
+                        "outline": "#a08e7a",
+                        "tertiary-fixed-dim": "#4edea3",
+                        "on-secondary-container": "#dfbcff",
+                        "secondary-container": "#7c03d3",
+                        "on-secondary-fixed": "#2c0051",
+                        "surface-bright": "#3a3939",
+                        "on-secondary": "#490080",
+                        "on-secondary-fixed-variant": "#6800b4",
+                        "primary-fixed-dim": "#ffb95f",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-fixed": "#ffddb8",
+                        "tertiary-container": "#30c88f",
+                        "secondary-fixed": "#f0dbff",
+                        "secondary": "#ddb8ff",
+                        "primary-container": "#f59e0b",
+                        "surface-dim": "#131313",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary": "#003824",
+                        "inverse-primary": "#855300",
+                        "secondary-fixed-dim": "#ddb8ff",
+                        "background": "#131313",
+                        "on-primary-fixed": "#2a1700",
+                        "surface-variant": "#353534",
+                        "on-primary": "#472a00",
+                        "surface-container-highest": "#353534",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-container-high": "#2a2a2a",
+                        "primary": "#ffc174",
+                        "error-container": "#93000a",
+                        "surface": "#131313",
+                        "on-primary-container": "#613b00",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#6ffbbe",
+                        "on-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-surface-variant": "#d8c3ad",
+                        "on-tertiary-container": "#004e34",
+                        "surface-container": "#201f1f",
+                        "error": "#ffb4ab"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(53, 53, 52, 0.6);
+            backdrop-filter: blur(24px);
+        }
+        .jewel-button {
+            background: linear-gradient(135deg, #ffc174 0%, #f59e0b 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30">
+<!-- Top Navigation Anchor (Suppressed default nav for transactional flow, but keeping identity) -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/60 backdrop-blur-xl shadow-[0_24px_40px_-15px_rgba(245,158,11,0.08)]">
+<div class="flex items-center justify-between px-6 py-4 w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="text-2xl font-black text-[#f59e0b] tracking-tighter font-headline">FixNow</span>
+<div class="h-6 w-[1px] bg-outline-variant/30 hidden md:block"></div>
+<span class="hidden md:block text-sm font-label uppercase tracking-widest text-on-surface-variant/70">Artisan Partner Program</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors text-sm font-medium">Save &amp; Exit</button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center border border-outline-variant/15">
+<span class="material-symbols-outlined text-primary">help</span>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-28 pb-20 px-4 md:px-6 max-w-6xl mx-auto min-h-screen">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Sidebar: Editorial Progress Tracker -->
+<aside class="lg:col-span-4 space-y-8 sticky top-28">
+<div class="space-y-2">
+<span class="text-primary font-label text-xs font-bold uppercase tracking-[0.2em]">Step 03 of 05</span>
+<h1 class="text-4xl font-headline font-extrabold tracking-tight text-on-background">Skill Selection &amp; Pricing</h1>
+<p class="text-on-surface-variant leading-relaxed">Let's define your expertise and set your professional rates. This helps us match you with the right clients.</p>
+</div>
+<nav class="space-y-6 relative before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-surface-container-highest">
+<!-- Step 1: Completed -->
+<div class="relative pl-10 group">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container font-bold">check</span>
+</div>
+<span class="block text-sm font-label font-semibold text-tertiary">Personal Info</span>
+<span class="text-xs text-on-surface-variant/60">Verified successfully</span>
+</div>
+<!-- Step 2: Completed -->
+<div class="relative pl-10 group">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-tertiary-container flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[16px] text-on-tertiary-container font-bold">check</span>
+</div>
+<span class="block text-sm font-label font-semibold text-tertiary">NIN Verification</span>
+<span class="text-xs text-on-surface-variant/60">Document ID: 8829-X</span>
+</div>
+<!-- Step 3: Active -->
+<div class="relative pl-10 group">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10 shadow-[0_0_15px_rgba(245,158,11,0.4)]">
+<div class="w-2 h-2 rounded-full bg-on-primary"></div>
+</div>
+<span class="block text-sm font-label font-semibold text-primary">Skill Selection</span>
+<span class="text-xs text-on-surface-variant">Defining your craft</span>
+</div>
+<!-- Step 4: Pending -->
+<div class="relative pl-10 group opacity-40">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+</div>
+<span class="block text-sm font-label font-semibold text-on-surface">Pricing Setup</span>
+<span class="text-xs text-on-surface-variant">Revenue preferences</span>
+</div>
+<!-- Step 5: Pending -->
+<div class="relative pl-10 group opacity-40">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<div class="w-2 h-2 rounded-full bg-outline"></div>
+</div>
+<span class="block text-sm font-label font-semibold text-on-surface">Portfolio Upload</span>
+<span class="text-xs text-on-surface-variant">Visual showcase</span>
+</div>
+</nav>
+<!-- Help Card -->
+<div class="p-6 rounded-xl glass-card border border-outline-variant/10 mt-12">
+<span class="material-symbols-outlined text-secondary mb-4">support_agent</span>
+<h4 class="font-headline font-bold text-on-background mb-2">Need help onboarding?</h4>
+<p class="text-sm text-on-surface-variant mb-4">Our artisan success team is available 24/7 to help you set up your profile.</p>
+<button class="text-primary font-bold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Chat with Support <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</aside>
+<!-- Right Content: Form Canvas -->
+<div class="lg:col-span-8 space-y-8">
+<!-- Skill Selection Section -->
+<section class="p-8 rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/10">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h3 class="text-xl font-headline font-bold text-on-background">Primary Skillset</h3>
+<p class="text-sm text-on-surface-variant">Select your main trade and up to 3 sub-specialties.</p>
+</div>
+<span class="px-3 py-1 rounded-full bg-secondary/10 text-secondary text-[10px] font-bold uppercase tracking-widest border border-secondary/20">Pro Tier Eligible</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+<!-- Skill Card 1 -->
+<div class="p-5 rounded-xl bg-surface-container-highest border-2 border-primary ring-2 ring-primary/20 cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary text-3xl">plumbing</span>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</div>
+<h4 class="font-bold text-on-background">Master Plumber</h4>
+<p class="text-xs text-on-surface-variant mt-1">Leak repairs, pipe fitting, drainage</p>
+</div>
+<!-- Skill Card 2 -->
+<div class="p-5 rounded-xl bg-surface-container-highest border-2 border-transparent hover:border-outline-variant/50 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">bolt</span>
+</div>
+<h4 class="font-bold text-on-background text-on-surface-variant">Electrician</h4>
+<p class="text-xs text-on-surface-variant/60 mt-1">Wiring, solar, lighting systems</p>
+</div>
+<!-- Skill Card 3 -->
+<div class="p-5 rounded-xl bg-surface-container-highest border-2 border-transparent hover:border-outline-variant/50 transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-3xl">imagesearch_roller</span>
+</div>
+<h4 class="font-bold text-on-background text-on-surface-variant">Interior Decor</h4>
+<p class="text-xs text-on-surface-variant/60 mt-1">Painting, wallpaper, tiling</p>
+</div>
+</div>
+<div class="space-y-4">
+<label class="block text-sm font-bold text-on-surface-variant uppercase tracking-widest">Sub-Specialties</label>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 rounded-full bg-surface-container-high border border-outline-variant/30 text-sm font-medium hover:border-primary cursor-pointer transition-colors">Emergency Leaks</span>
+<span class="px-4 py-2 rounded-full bg-primary/10 border border-primary text-primary text-sm font-medium cursor-pointer">Sewer Line Repair</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-high border border-outline-variant/30 text-sm font-medium hover:border-primary cursor-pointer transition-colors">Water Heater Installation</span>
+<span class="px-4 py-2 rounded-full bg-surface-container-high border border-outline-variant/30 text-sm font-medium hover:border-primary cursor-pointer transition-colors">Smart Home Plumbing</span>
+<button class="px-4 py-2 rounded-full border border-dashed border-outline-variant/50 text-sm text-on-surface-variant flex items-center gap-1 hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-sm">add</span> Add Custom
+                            </button>
+</div>
+</div>
+</section>
+<!-- Pricing & Rate Section -->
+<section class="p-8 rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/10">
+<h3 class="text-xl font-headline font-bold text-on-background mb-6">Service Pricing</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant">Base Call-Out Fee</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="text-primary font-bold">$</span>
+</div>
+<input class="w-full pl-10 pr-4 py-4 bg-surface-container-highest border-none rounded-xl text-on-background focus:ring-2 focus:ring-primary/20 transition-all font-headline font-bold text-lg" id="input-callout" placeholder="0.00" type="number" value="45"/>
+<div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+<span class="text-on-surface-variant text-xs font-bold uppercase">USD</span>
+</div>
+</div>
+<p class="text-[11px] text-on-surface-variant/60 italic">Standard minimum fee for any onsite visit.</p>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-semibold text-on-surface-variant">Hourly Rate (Pro)</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="text-primary font-bold">$</span>
+</div>
+<input class="w-full pl-10 pr-4 py-4 bg-surface-container-highest border-none rounded-xl text-on-background focus:ring-2 focus:ring-primary/20 transition-all font-headline font-bold text-lg" id="input-hourly" placeholder="0.00" type="number" value="85"/>
+<div class="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
+<span class="text-on-surface-variant text-xs font-bold uppercase">/HR</span>
+</div>
+</div>
+<p class="text-[11px] text-on-surface-variant/60 italic">Suggested rate for your area is $70 - $110.</p>
+</div>
+</div>
+<!-- Payout Preference -->
+<div class="mt-8 p-6 rounded-xl bg-[#f59e0b]/5 border border-[#f59e0b]/10">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-on-background">Instant Payouts Enabled</h4>
+<p class="text-sm text-on-surface-variant">Get paid immediately after job completion with FixNow Direct.</p>
+</div>
+<div class="flex items-center">
+<div class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-on-primary rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Teaser -->
+<section class="p-8 rounded-xl bg-surface-container-low/80 backdrop-blur-md border border-outline-variant/10 relative overflow-hidden group">
+<div class="absolute inset-0 opacity-10 group-hover:opacity-20 transition-opacity">
+<img alt="Toolbox" class="w-full h-full object-cover" data-alt="close-up of professional organized plumbing tools and metal wrenches on a dark industrial background with soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxk1JsynOMuDSBNbc0BWu6Hyntg1xyLauCgw4whG_ygoARFUbRwTIX4OZZ_P5GIFcsaXVPpjG4_1uGgeYbVRUKQZZ99LkbmZyQSAzvJ7QOed19NardkYaJgtU9GdrW0icwj9SkpH6VJTI1i5f-tiPezY6k4vxobGE6-TxCPWKiEyGmll4kG_OUpUgTgMX6-Btj2hBP-c8SYGi7s1g7OJ3Th5VmjuA6hDNgzotno8VkhtW_5QZ1G4zv5xLy2z04I-6Wv1_Be3BlBkuz"/>
+</div>
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="space-y-1">
+<h3 class="text-xl font-headline font-bold text-on-background">Portfolio &amp; Work Photos</h3>
+<p class="text-sm text-on-surface-variant">Upload at least 5 photos of your past projects to gain the "Trusted" badge.</p>
+</div>
+<button class="px-6 py-3 rounded-xl bg-surface-container-highest border border-outline-variant/30 font-bold hover:bg-surface-bright transition-colors text-sm">
+                            Configure Later
+                        </button>
+</div>
+</section>
+<!-- Action Buttons -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-4">
+<button class="flex items-center gap-2 text-on-surface-variant font-bold px-8 py-4 hover:text-on-background transition-colors">
+<span class="material-symbols-outlined">arrow_back</span> Back
+                    </button>
+<div class="flex flex-col md:flex-row gap-4 w-full md:w-auto">
+<button class="px-8 py-4 rounded-xl border border-outline-variant/30 font-bold text-on-surface-variant hover:bg-surface-container-highest transition-colors">Save Draft</button>
+<button id="btn-next" class="jewel-button px-12 py-4 rounded-xl font-headline font-extrabold text-on-primary-container shadow-xl shadow-primary/20 active:scale-95 transition-all">
+                            Continue to Portfolio
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Global Progress Bar (Mobile) -->
+<div class="fixed bottom-0 left-0 w-full h-1.5 bg-surface-container-highest md:hidden">
+<div class="h-full bg-primary w-[60%] shadow-[0_0_10px_#f59e0b]"></div>
+</div>
+<!-- Hidden standard Nav for this specific focused flow (suppressed as per instructions for transactional pages) -->
+<!-- The prompt requires suppressing Nav for Transactional focus, which Onboarding is. -->
+
+<script src="../scripts/api.js"></script>
+<script>
+/**
+ * artisan-onboarding.js
+ * This page represents Step 3 (Skill Selection & Pricing) of artisan onboarding.
+ * It saves step 3 data to the backend then advances to step 4.
+ * Steps 1 & 2 were completed before reaching this page (post-signup).
+ */
+
+Auth.requireAuth();
+
+const user = Auth.getUser();
+if (!user || user.role !== 'artisan') {
+  Router.go('home');
+}
+
+// Find "Save & Exit" button
+document.querySelector('[class*="text-on-surface-variant hover:text-primary"]')
+  ?.addEventListener('click', () => {
+    if (confirm('Save progress and exit?')) {
+      Router.go('home');
+    }
+  });
+
+// ── Collect selected skill chips ──────────────────────
+function getSelectedSkills() {
+  const skills = [];
+  document.querySelectorAll('.skill-chip-selected, [class*="bg-primary"]').forEach(el => {
+    const text = el.textContent.trim();
+    if (text && text.length < 50) skills.push(text);
+  });
+  return skills;
+}
+
+// ── Submit step 3 ─────────────────────────────────────
+const btnNext = document.getElementById('btn-next');
+if (btnNext) {
+  btnNext.addEventListener('click', async () => {
+    const callOutFee = parseFloat(document.getElementById('input-callout')?.value) || 0;
+    const hourlyRate = parseFloat(document.getElementById('input-hourly')?.value) || 0;
+    const subSpecialties = getSelectedSkills();
+
+    UI.setLoading(btnNext, true);
+    try {
+      await API.put('/artisans/onboarding', {
+        step: 3,
+        primaryService: 'Electrical Work', // default; real form would collect this
+        subSpecialties,
+        callOutFee,
+        hourlyRate,
+      });
+      UI.toast('Step 3 saved!', 'success');
+      // Step 4 would be a separate page; for now redirect to home
+      setTimeout(() => Router.go('home'), 800);
+    } catch (e) {
+      UI.toast(e.message || 'Save failed', 'error');
+      UI.setLoading(btnNext, false);
+    }
+  });
+}
+</script>
+
+</body></html>

@@ -1,0 +1,34 @@
+# ─────────────────────────────────────────────────────
+#  FixNow Server — .gitignore
+# ─────────────────────────────────────────────────────
+
+# Dependencies
+node_modules/
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.production
+
+# Uploaded files (serve from cloud storage in production)
+uploads/
+
+# Build / dist artefacts
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Runtime
+.DS_Store
+Thumbs.db
+*.pid
+
+# IDE
+.vscode/
+.idea/

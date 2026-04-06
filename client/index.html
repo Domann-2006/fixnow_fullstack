@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>FixNow</title>
+  <script>
+    // Root redirect — send to home if logged in, otherwise login
+    const token = localStorage.getItem('fixnow_token');
+    window.location.replace(token ? '/pages/home.html' : '/pages/login.html');
+  </script>
+</head>
+<body></body>
+</html>
