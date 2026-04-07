@@ -10,7 +10,7 @@
  *   - UI — toast notifications, loading states (no UI changes)
  */
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = 'https://fixnow-fullstack-backend.onrender.com/api';
 
 // ── Token storage ─────────────────────────────────────
 const Auth = {
