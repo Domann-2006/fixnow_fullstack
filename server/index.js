@@ -33,8 +33,11 @@ app.use(
   cors({
     origin: [
       process.env.CLIENT_URL || "http://localhost:3000",
-      "http://localhost:5173", // Vite dev server
-      "http://127.0.0.1:5500", // VS Code Live Server
+      "http://localhost:5173",
+      "http://127.0.0.1:5500",
+
+      // ✅ ADD YOUR NETLIFY URL HERE
+      "https://fixnowd.netlify.app" 
     ],
     credentials: true,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
